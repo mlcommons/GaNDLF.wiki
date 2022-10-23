@@ -37,7 +37,7 @@ The remote "origin" should point to your fork, e.g. https://github.com/Alexander
 
 **DOUBLE CHECK THAT YOUR REMOTES CONFIGURATION IS CORRECT.**
 If your "origin" is https://github.com/CBICA/GaNDLF.git or https://github.com/mlcommons/GaNDLF.git (as it would be by cloning those directly), 
-any pushes you do will go directly to the main repo. At best, this will fail with a permissions error, and at worst, it will overwrite/break the main repo. So **don't do it.**. 
+any pushes you do will go directly to the main repo. At best, this will fail with a permissions error, and at worst, it will overwrite/break the main repo. So **don't do it.** 
 
 Then to pull branch info from upstream:
 
@@ -101,5 +101,7 @@ If the fork doesn't already have a copy of that branch, you'll get an error abou
 `git push --set-upstream origin my-feature-branch`
 
 Note that you don't need -f/--force in this case, because you aren't overwriting anything on the remote -- you are simply creating a new branch on the remote from your local branch.
+
+You can now create a pull request in the typical way, and only your relevant changes should show up.
 
 
