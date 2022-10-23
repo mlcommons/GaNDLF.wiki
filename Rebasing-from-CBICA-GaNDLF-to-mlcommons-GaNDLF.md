@@ -9,7 +9,7 @@ For new changes, you can just branch off of the mlcommons/GaNDLF master and all 
 Effectively this process snips off your changes from the top of the old history, and grafts them onto the new history.
 As part of this process, we will also check your local git configuration just to make sure we're pointing to the right place.
 
-These instructions only apply if you are working on a fork of the GaNDLF repo. If you are working with mirror(s) or remotes with different fetch/push URLs, you will need to modify the git remote configuration to suit your situation.
+**PLEASE NOTE**: These instructions only apply if you are working on a fork of the GaNDLF repo. If you are working with mirror(s) or remotes with different fetch/push URLs, you will need to modify the git remote configuration to suit your situation.
 
 # Rebase instructions:
 
