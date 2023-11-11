@@ -5,10 +5,9 @@ Welcome to the GaNDLF wiki!
 * Full documentation: https://gandlf.org/
 * If you are moving from the older CBICA repository, please follow [this guide](https://github.com/mlcommons/GaNDLF/wiki/Rebasing-from-CBICA-GaNDLF-to-mlcommons-GaNDLF) to rebase your current fork.
 
-
 ## New releases and making version updates
 
-0. [The version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) should have the latest development version information.
+0. [The version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) should have the latest development version information. As far as possible, GaNDLF follows [Semantic Versioning](https://semver.org/).
 1. Update [the version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) to **remove** `"-dev"` from the `__version__` variable, and change to whatever number the version needs to be tagged to.
 2. [Create a new release](https://github.com/mlcommons/GaNDLF/releases/new) of the main development branch using the new number referred to in the `__version__` variable.
   - Give a meaningful title.
