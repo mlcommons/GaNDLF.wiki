@@ -14,4 +14,5 @@ Welcome to the GaNDLF wiki!
   - Use the [option "Generate release notes" on GitHub](https://docs.github.com/en/enterprise-cloud@latest/repositories/releasing-projects-on-github/automatically-generated-release-notes).
   - Select appropriate options.
   - Publish.
-3. Update [the version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) to **add** `"-dev"` in the `__version__` variable, and increase the version number as appropriate. This will be used for [nightly publishing of development builds](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/publish-nightly.yml).
+3. Update [the version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) to **add** `"-dev"` in the `__version__` variable, and increase the version number as appropriate. This will be used for [nightly publishing of development builds](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/publish-nightly.yml). Ensure that the new version is also updated in all [sample configurations](https://github.com/mlcommons/GaNDLF/tree/master/samples) and in the [testing configurations](https://github.com/mlcommons/GaNDLF/tree/master/testing) so that unit tests will pass.
+  - For simplicity, just search for the current version throughout the project and replace with the new version number.
