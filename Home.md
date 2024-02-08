@@ -15,4 +15,4 @@ Welcome to the GaNDLF wiki!
   - Select appropriate options.
   - Publish.
 3. Update [the version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) to **add** `"-dev"` in the `__version__` variable, and increase the version number as appropriate. This will be used for [nightly publishing of development builds](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/publish-nightly.yml). Ensure that the new version is also updated in all [sample configurations](https://github.com/mlcommons/GaNDLF/tree/master/samples) and in the [testing configurations](https://github.com/mlcommons/GaNDLF/tree/master/testing) so that unit tests will pass.
-  - For simplicity, just search for the current version throughout the project and replace with the new version number.
+  - For simplicity, one can use the `gandlf_updateVersion` script.
