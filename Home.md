@@ -16,3 +16,9 @@ Welcome to the GaNDLF wiki!
   - Publish.
 3. Update [the version file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) to **add** `"-dev"` in the `__version__` variable, and increase the version number as appropriate. This will be used for [nightly publishing of development builds](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/publish-nightly.yml). Ensure that the new version is also updated in all [sample configurations](https://github.com/mlcommons/GaNDLF/tree/master/samples) and in the [testing configurations](https://github.com/mlcommons/GaNDLF/tree/master/testing) so that unit tests will pass.
   - For simplicity, one can use the `gandlf_updateVersion` script.
+
+## Updating CI/CD tests
+
+0. All common installations are handled by a [composite action](https://docs.github.com/en/actions/sharing-automations/creating-actions/creating-a-composite-action) in [this file](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/dependencies/action.yml).
+1. For any changes to dependencies, please update the section "Install dependencies and package" in the above file.
+2. Depending on where new CI/CD tests need to be updated/added, please take a look at the other [workflows](https://github.com/mlcommons/GaNDLF/tree/master/.github/workflows).
