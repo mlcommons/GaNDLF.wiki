@@ -18,6 +18,7 @@ Welcome to the GaNDLF wiki!
   - Publish the release.
 3. Update the [`version.py` file](https://github.com/mlcommons/GaNDLF/blob/master/GANDLF/version.py) to **add** `"-dev"` in the `__version__` variable, and increase the version number as appropriate. This will be used for [nightly publishing of development builds](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/publish-nightly.yml). Ensure that the new version is also updated in all [sample configurations](https://github.com/mlcommons/GaNDLF/tree/master/samples) and in the [testing configurations](https://github.com/mlcommons/GaNDLF/tree/master/testing) so that unit tests will pass.
   - For simplicity, one can use the `gandlf_updateVersion` script.
+  - **Note** that you should try to do the release and `-dev` version update on the same day, otherwise multiple versions with the "tag" with datestamp will get pushed to PyPi.
 4. The CD scripts for [nightly](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/publish-nightly.yml) and [published](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/main.yml) should take care of pushing to PyPi.
 
 ## Updating CI/CD tests
