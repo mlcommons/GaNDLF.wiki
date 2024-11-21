@@ -1,4 +1,4 @@
-Welcome to the GaNDLF wiki!
+Welcome to the GaNDLF Developer wiki!
 
 ## Start
 
