@@ -23,6 +23,20 @@ Welcome to the GaNDLF Developer wiki!
 
 ## Updating CI/CD tests
 
+### Common Installation
+
 0. All common installations are handled by a [composite action](https://docs.github.com/en/actions/sharing-automations/creating-actions/creating-a-composite-action) in [this file](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/dependencies/action.yml).
 1. For any changes to dependencies, please update the section "Install dependencies and package" in the above file.
-2. Depending on where new CI/CD tests need to be updated/added, please take a look at the other [workflows](https://github.com/mlcommons/GaNDLF/tree/master/.github/workflows).
+
+### Main Tests
+
+0. The main tests are defined in [this file](https://github.com/mlcommons/GaNDLF/blob/master/.github/workflows/python-test.yml).
+1. For any changes to the main tests, please update the relevant sections in the above file.
+2. It is structured to run parallel tests across different configurations to improve efficiency and reduce overall testing time (refer to [this PR](https://github.com/mlcommons/GaNDLF/pull/1031) for details).
+3. The test matrix includes various test groups, each targeting specific aspects of the codebase.
+4. Each test group is executed in isolation, allowing for more granular control over the testing process and easier identification of issues.
+
+### Adding new tests
+
+0. Refer to other [workflows](https://github.com/mlcommons/GaNDLF/tree/master/.github/workflows).
+1. Check [GitHub documentation](https://docs.github.com/en/actions) on this topic.
